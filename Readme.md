@@ -53,4 +53,7 @@ It can read your PDF or TXT documents and answer questions about them using an A
 
 ```bash
 git clone https://github.com/yourusername/rag-chat-ollama.git
-cd rag-chat-ollama
+pip install -r requirements.txt
+sudo apt install tesseract-ocr poppler-utils
+streamlit run rag.py
+
