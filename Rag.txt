@@ -1,0 +1,100 @@
+1. Paris is the capital city of France and is known for its art, culture, and fashion.
+2. The Eiffel Tower is one of the most famous landmarks in Paris.
+3. The Louvre Museum houses thousands of works of art, including the Mona Lisa.
+4. Python is a versatile programming language used in web development, AI, and data science.
+5. JavaScript is primarily used for web development to make interactive websites.
+6. The Great Wall of China stretches over 13,000 miles and was built to protect China from invasions.
+7. Mount Everest is the highest mountain in the world, located in the Himalayas.
+8. The Nile River is the longest river in the world, flowing through multiple countries in Africa.
+9. Tesla is a leading electric vehicle manufacturer founded by Elon Musk.
+10. SpaceX is a private aerospace company that aims to reduce the cost of space travel.
+11. Machine learning is a subset of artificial intelligence focused on training models to learn patterns.
+12. Neural networks are inspired by the human brain and are used in deep learning.
+13. The Amazon rainforest is the largest tropical rainforest and is home to millions of species.
+14. Climate change is caused by greenhouse gas emissions and affects weather patterns globally.
+15. Renewable energy sources include solar, wind, hydro, and geothermal energy.
+16. The human brain has approximately 86 billion neurons.
+17. Photosynthesis is the process by which plants convert sunlight into energy.
+18. The Pacific Ocean is the largest ocean on Earth.
+19. The Atlantic Ocean separates the Americas from Europe and Africa.
+20. The Taj Mahal is a famous mausoleum in India built by Shah Jahan.
+21. The Pyramids of Giza in Egypt are ancient wonders of the world.
+22. Nikola Tesla was a pioneering inventor known for AC electricity systems.
+23. Albert Einstein developed the theory of relativity, transforming physics.
+24. Isaac Newton formulated the laws of motion and universal gravitation.
+25. Marie Curie discovered radioactivity and won two Nobel Prizes.
+26. The moon orbits the Earth approximately every 27.3 days.
+27. Venus is the hottest planet in our solar system due to its thick atmosphere.
+28. Mars is known as the Red Planet and is a candidate for human exploration.
+29. Jupiter is the largest planet in our solar system with a strong magnetic field.
+30. Saturn is famous for its rings composed of ice and rock.
+31. Mercury is the closest planet to the Sun.
+32. Uranus rotates on its side and has a faint ring system.
+33. Neptune is known for its deep blue color and strong winds.
+34. Black holes are regions in space where gravity is so strong that not even light can escape.
+35. Galaxies are massive systems of stars, planets, gas, and dust bound by gravity.
+36. The Milky Way is the galaxy that contains our solar system.
+37. Andromeda is the nearest spiral galaxy to the Milky Way.
+38. Dark matter is a mysterious substance that makes up most of the universe’s mass.
+39. Quantum mechanics describes the behavior of particles at atomic and subatomic levels.
+40. Relativity explains how time and space are linked, especially at high speeds.
+41. The human heart pumps blood through the circulatory system.
+42. The lungs are responsible for exchanging oxygen and carbon dioxide.
+43. DNA carries genetic information in all living organisms.
+44. Genes are segments of DNA that determine specific traits.
+45. The human skeleton provides structure and protection for organs.
+46. Muscles work with the skeleton to allow movement.
+47. The digestive system processes food and absorbs nutrients.
+48. The liver detoxifies chemicals and metabolizes drugs.
+49. The kidneys filter waste products from the blood.
+50. The brain controls thoughts, memory, emotions, and body functions.
+51. The spinal cord transmits signals between the brain and body.
+52. Immunity protects the body from diseases and infections.
+53. Vaccines stimulate the immune system to prevent diseases.
+54. Antibiotics fight bacterial infections but not viral infections.
+55. Viruses are microscopic agents that infect living cells.
+56. Bacteria can be beneficial or harmful to humans.
+57. Fungi include yeasts, molds, and mushrooms.
+58. The cell is the basic unit of life.
+59. Mitosis is the process of cell division for growth and repair.
+60. Meiosis produces gametes for sexual reproduction.
+61. Photosynthesis occurs in the chloroplasts of plant cells.
+62. Respiration converts glucose into energy for cells.
+63. Ecosystems consist of living organisms interacting with their environment.
+64. Food chains show how energy moves between organisms.
+65. Predators hunt prey for survival.
+66. Herbivores eat plants, carnivores eat meat, and omnivores eat both.
+67. Biodiversity is the variety of life in a particular habitat or ecosystem.
+68. Endangered species are at risk of extinction.
+69. Conservation efforts aim to protect ecosystems and wildlife.
+70. Recycling reduces waste and conserves natural resources.
+71. Global warming is caused by excess greenhouse gases in the atmosphere.
+72. Deforestation leads to loss of habitat and contributes to climate change.
+73. Oceans absorb carbon dioxide and regulate the Earth’s climate.
+74. Volcanoes release magma, ash, and gases from the Earth’s crust.
+75. Earthquakes occur when tectonic plates shift suddenly.
+76. Tsunamis are giant waves caused by underwater earthquakes or landslides.
+77. Hurricanes are powerful storms with strong winds and heavy rain.
+78. Tornadoes are rapidly rotating columns of air extending from a thunderstorm.
+79. Lightning is a discharge of electricity in the atmosphere.
+80. Rainbows form when sunlight is refracted and reflected by water droplets.
+81. The equator divides the Earth into northern and southern hemispheres.
+82. The prime meridian passes through Greenwich, England.
+83. Time zones are regions where the same standard time is used.
+84. Satellites orbit the Earth to provide communication and data.
+85. GPS uses satellites to determine precise locations on Earth.
+86. Internet connects computers globally to exchange information.
+87. Social media platforms allow people to communicate and share content online.
+88. Artificial intelligence is the simulation of human intelligence in machines.
+89. Robotics combines AI and engineering to create machines that can perform tasks.
+90. Self-driving cars use sensors and AI to navigate roads safely.
+91. Blockchain is a decentralized ledger for secure digital transactions.
+92. Cryptocurrencies like Bitcoin operate on blockchain technology.
+93. Cybersecurity protects systems and data from digital attacks.
+94. Passwords, encryption, and firewalls are key cybersecurity tools.
+95. Cloud computing provides scalable computing resources over the internet.
+96. Virtual reality creates immersive digital experiences.
+97. Augmented reality overlays digital content onto the real world.
+98. 3D printing builds physical objects layer by layer from digital models.
+99. Drones are unmanned aerial vehicles used for delivery, photography, and surveillance.
+100. Renewable energy technologies help reduce reliance on fossil fuels and combat climate change.
